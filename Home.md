@@ -7,4 +7,4 @@
 [GoogleProxy101](https://mathteamonly.pintravel.ro/404)
 
 
-[Google](google.com)
+[Google](https://google.com)
