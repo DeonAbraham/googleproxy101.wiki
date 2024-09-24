@@ -10,3 +10,5 @@
 [Google](https://google.com)
 
 [Bard](https://gemini.google.com)
+
+[?](bit.ly/mgsites)
