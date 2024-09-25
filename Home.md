@@ -11,4 +11,4 @@
 
 [Bard](https://gemini.google.com)
 
-[?](https://https://deploy.cloud.run/?git_repo=https://github.com/TheUnblockedHubOfficial/UBH-V1/)
+[?](https://deploy.cloud.run/?git_repo=https://github.com/TheUnblockedHubOfficial/UBH-V1/)
