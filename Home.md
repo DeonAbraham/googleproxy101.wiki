@@ -12,3 +12,5 @@
 [Bard](https://gemini.google.com)
 
 [?](https://deploy.cloud.run/?git_repo=https://github.com/TheUnblockedHubOfficial/UBH-V1/)
+
+[hix](https://chat.hix.ai/)
