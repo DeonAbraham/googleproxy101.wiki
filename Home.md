@@ -4,7 +4,7 @@
 [Illuminate](https://auth.illuminateed.com/#/899bd3a9-8a4c-4302-92d4-fdab33ac99f4)
 
 
-[GoogleProxy101](https://learnto.reading.dynuddns.com/404)
+[GoogleProxy101](https://idontlikespiralytoomanyanime.onrender.com/404)
 
 
 [Google](https://google.com)
