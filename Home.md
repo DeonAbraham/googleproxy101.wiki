@@ -11,5 +11,7 @@
 
 [Bard](https://gemini.google.com)
 
+[w](https://docs.google.com/forms/d/e/1FAIpQLSdcEsjpoLank017vEjk2v5uGFeADdedT5mksGUEYntOl-2-3A/closedform)
+
 
 
