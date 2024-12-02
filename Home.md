@@ -4,7 +4,7 @@
 [Illuminate](https://auth.illuminateed.com/#/899bd3a9-8a4c-4302-92d4-fdab33ac99f4)
 
 
-[GoogleProxy101](https://deerparkisamazing.costafruta.cl/rx)
+[GoogleProxy101](https://practice.odoobooks.com/rx)
 
 
 [Google](https://google.com)
