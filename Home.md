@@ -12,7 +12,8 @@
 [Bard](https://gemini.google.com)
 
 [Emerald](https://johnsastirdry.unitgrapigs.com/)
+
 [Em2](https://emerald.soon.it/)
 
-
+[Em3](https://chrislikesfriedchicken.unitgrapigs.com/)
 
