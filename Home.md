@@ -11,7 +11,7 @@
 
 [Bard](https://gemini.google.com)
 
-[Emerald](https://johnsastirdry.unitgrapigs.com/)
+[Minecraft](https://www.otomads.top/game/minecraft/version/1.8/)
 
 [Em2](https://emerald.soon.it/)
 
