@@ -5,11 +5,11 @@
 
 [Bard](https://gemini.google.com)
 
-[GrokX AI](grok.com)
+[GrokX AI](https://grok.com)
+
+[Deepseek](https://chat.deepseeek.com )
 
 [Poe](https://poe.com/login)
-
-[Deepseek](chat.deepseeek.com )
 
 [Minecraft](https://www.otomads.top/game/minecraft/version/1.8/)
 
