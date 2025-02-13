@@ -7,7 +7,7 @@
 
 [Grok AI](https://grok.com)
 
-[Deepseek](https://chat.deepseeek.com )
+[Deepseek](https://chat.deepseek.com/sign_in)
 
 [Poe](https://poe.com/login)
 
