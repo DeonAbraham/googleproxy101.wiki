@@ -5,7 +5,7 @@
 
 [Bard](https://gemini.google.com)
 
-[GrokX AI](https://grok.com)
+[Grok AI](https://grok.com)
 
 [Deepseek](https://chat.deepseeek.com )
 
