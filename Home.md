@@ -11,7 +11,7 @@
 
 [Poe](https://poe.com/login)
 
-[Rammerhead] (https://jahawktuah.youpc.ro/)
+[Rammerhead](https://jahawktuah.youpc.ro/)
 
 [Minecraft](https://www.otomads.top/game/minecraft/version/1.8/)
 
