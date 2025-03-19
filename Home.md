@@ -13,7 +13,13 @@
 
 [CanLite Proxy](https://everyonegetsnews.org/)
 
-[[Fast]Proxy](https://bdgisagreatwebsite.online/)
+[[Fast] Proxy](https://bdgisagreatwebsite.online/)
+
+[[Fast] Emerald Proxy](https://midashasgold.skibiditoi.lat/)
+
+[[Fast] Emerald Proxy](https://sayless.series.3.suarakeadilan.org/)
+
+[[Fast] Emerald Proxy](https://giggitygoogitygoo.crepito.ar/)
 
 [Minecraft](https://www.otomads.top/game/minecraft/version/1.8/)
 
