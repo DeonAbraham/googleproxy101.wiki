@@ -11,7 +11,9 @@
 
 [Poe](https://poe.com/login)
 
-[Rammerhead](https://jahawktuah.youpc.ro/)
+[CanLite Proxy](https://everyonegetsnews.org/)
+
+[[Fast]? Proxy](https://bdgisagreatwebsite.online/)
 
 [Minecraft](https://www.otomads.top/game/minecraft/version/1.8/)
 
