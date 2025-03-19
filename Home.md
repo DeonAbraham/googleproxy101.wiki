@@ -13,7 +13,7 @@
 
 [CanLite Proxy](https://everyonegetsnews.org/)
 
-[[Fast]? Proxy](https://bdgisagreatwebsite.online/)
+[[Fast]Proxy](https://bdgisagreatwebsite.online/)
 
 [Minecraft](https://www.otomads.top/game/minecraft/version/1.8/)
 
