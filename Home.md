@@ -21,6 +21,10 @@
 
 [[Fast] Emerald Proxy](https://giggitygoogitygoo.crepito.ar/)
 
+[Interstellar](https://alumulakakro.unibutton.com/?)
+
+[Interstellar](https://matheiuslikesmen.bouncers4rent.com/?)
+
 [Minecraft](https://www.otomads.top/game/minecraft/version/1.8/)
 
 [Game Site #1](https://aydenisanunc.razorlan.info/projects.html)
