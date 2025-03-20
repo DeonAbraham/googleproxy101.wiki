@@ -15,9 +15,9 @@
 
 [[Fast] Proxy](https://bdgisagreatwebsite.online/)
 
-[[Fast] Emerald Proxy](https://midashasgold.skibiditoi.lat/)[Emerald Proxy](https://sayless.series.3.suarakeadilan.org/)[Emerald Proxy](https://giggitygoogitygoo.crepito.ar/)
+[[Fast] Emerald Proxy](https://midashasgold.skibiditoi.lat/)  [Emerald Proxy](https://sayless.series.3.suarakeadilan.org/)  [Emerald Proxy](https://giggitygoogitygoo.crepito.ar/)
 
-[Interstellar](https://alumulakakro.unibutton.com/?)[Interstellar](https://matheiuslikesmen.bouncers4rent.com/?)
+[Interstellar](https://alumulakakro.unibutton.com/?)  [Interstellar](https://matheiuslikesmen.bouncers4rent.com/?)
 
 [Minecraft](https://www.otomads.top/game/minecraft/version/1.8/)
 
