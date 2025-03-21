@@ -19,7 +19,7 @@
 
 [Interstellar](https://matheiuslikesmen.bouncers4rent.com/wjasjas)
 
-[space Proxy] (https://grimace-shake.skibidi-rizz-gyatt-fanum-tax-sigma-ohio.ct.ws/)
+[space Proxy](https://grimace-shake.skibidi-rizz-gyatt-fanum-tax-sigma-ohio.ct.ws/)
 
 [Minecraft](https://www.otomads.top/game/minecraft/version/1.8/)
 
