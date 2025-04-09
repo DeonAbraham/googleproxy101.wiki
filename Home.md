@@ -23,6 +23,8 @@
 
 [Space Proxy](https://sso.jaaax.net/)
 
+[DayDreamX Proxy](https://home.ribolov.lv/)
+
 [Minecraft](https://www.otomads.top/game/minecraft/version/1.8/)
 
 [Game Site #1](https://aydenisanunc.razorlan.info/projects.html)
