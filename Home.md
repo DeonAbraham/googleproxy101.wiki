@@ -11,15 +11,15 @@
 
 [Poe](https://poe.com/login)
 
-[CanLite Proxy](https://everyonegetsnews.org/)
+[Shadow Proxy](https://the.justlearning.net/)
 
-[[Fast] Proxy](https://bdgisagreatwebsite.online/)
+[Utopia Proxy](https://hellohappyworldmcworld123.mooo.com/)
 
-[[Fast] Emerald Proxy](https://midashasgold.skibiditoi.lat/)  [Emerald Proxy](https://sayless.series.3.suarakeadilan.org/)  [Emerald Proxy](https://giggitygoogitygoo.crepito.ar/)
+[[Fast] Emerald Proxy](https://midashasgold.skibiditoi.lat/) 
 
-[Interstellar](https://matheiuslikesmen.bouncers4rent.com/wjasjas)
+[Interstellar](https://www.lunchly20.i-like-my-cheese-drippy-bruh.donburistellar.dyndns64.de/ashg)
 
-[Space Proxy](https://grimace-shake.skibidi-rizz-gyatt-fanum-tax-sigma-ohio.ct.ws/)
+[Rammerhead Proxy](https://rammerdabest82367.hoffer.cx/)
 
 [Minecraft](https://www.otomads.top/game/minecraft/version/1.8/)
 
