@@ -21,11 +21,14 @@
 
 [Rammerhead Proxy](https://rammerdabest82367.hoffer.cx/)
 
+[Space Proxy](https://sso.jaaax.net/)
+
 [Minecraft](https://www.otomads.top/game/minecraft/version/1.8/)
 
 [Game Site #1](https://aydenisanunc.razorlan.info/projects.html)
 
 [Game Site #2](https://doing-green-now.nokedli.org/)
+
 
 
 
