@@ -15,7 +15,7 @@
 
 [Utopia Proxy](https://hellohappyworldmcworld123.mooo.com/)
 
-[[Fast] Emerald Proxy](https://midashasgold.skibiditoi.lat/) 
+[[Fast] Mexi Math](https://mexisigma.ajh.boats/) 
 
 [Interstellar](https://www.lunchly20.i-like-my-cheese-drippy-bruh.donburistellar.dyndns64.de/ashg)
 
