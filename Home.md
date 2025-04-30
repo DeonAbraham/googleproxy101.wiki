@@ -11,7 +11,7 @@
 
 [Poe](https://poe.com/login)
 
-[Shadow Proxy](https://the.justlearning.net/)
+[Shadow Proxy](https://learnela.dicionar.io/)
 
 [Utopia Proxy](https://hellohappyworldmcworld123.mooo.com/)
 
