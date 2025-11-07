@@ -11,7 +11,7 @@
 
 [Poe](https://poe.com/login)
 
-[Shadow Proxy](https://chessstudyreview.gregoryzhang.com/)
+[UniUB Proxy](https://rylan67stuff.science.home-webserver.de/#home)
 
 [Utopia Proxy](https://hellohappyworldmcworld123.mooo.com/)
 
