@@ -5,7 +5,7 @@
 
 [Bard](https://gemini.google.com)
 
-[Grok AI](https://docs.google.com/document/d/12sXKEVj0LmRIWrtUAn0SovM-FecSjV_HcwXQ3uiwKas/edit?tab=t.0)
+[Copilot](https://copilot.microsoft.com/)
 
 [Deepseek](https://chat.deepseek.com/sign_in)
 
