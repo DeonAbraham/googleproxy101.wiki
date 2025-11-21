@@ -17,7 +17,7 @@
 
 [[Fast] Mexi Math](https://mexisigma.ajh.boats/) 
 
-[Interstellar](https://www.lunchly20.i-like-my-cheese-drippy-bruh.donburistellar.dyndns64.de/ashg)
+[Interstellar](http://khanhow-to-do-math.itafricagroup.com/)
 
 [Rammerhead Proxy](https://rammerdabest82367.hoffer.cx/)
 
@@ -33,7 +33,6 @@
 
 [Gmail]{https://mail.google.com/mail/u/0/#inbox}
 
-[Gmail]{https://www.youtube.com/watch?v=WhXZz5ktwBA}
 
 
 
