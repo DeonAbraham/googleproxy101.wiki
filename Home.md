@@ -6,7 +6,7 @@
 
 [Bard](https://gemini.google.com)
 
-[Gmail] (https://mail.google.com/mail/u/0/#inbox}
+[Gmail](https://mail.google.com/mail/u/0/}
 
 [UniUB Proxy](https://rylan67stuff.science.home-webserver.de/#home)
 
