@@ -12,6 +12,8 @@
 
 [Interstellar](http://khanhow-to-do-math.itafricagroup.com/67)
 
+[Space Proxy](https://info.bostoncareercounselor.com/)
+
 
 ***
 
@@ -32,7 +34,7 @@
 
 [Rammerhead Proxy](https://rammerdabest82367.hoffer.cx/)
 
-[Space Proxy](https://sso.jaaax.net/)
+
 
 [DayDreamX Proxy](https://home.ribolov.lv/)
 
