@@ -14,6 +14,8 @@
 
 [Space Proxy](https://info.bostoncareercounselor.com/)
 
+[DayDreamX Proxy](https://use.ddnss.de/)
+
 
 ***
 
@@ -36,7 +38,7 @@
 
 
 
-[DayDreamX Proxy](https://home.ribolov.lv/)
+[DayDreamX Proxy](https://use.ddnss.de/)
 
 [Minecraft](https://www.otomads.top/game/minecraft/version/1.8/)
 
