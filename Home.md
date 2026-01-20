@@ -10,7 +10,7 @@
 
 [UniUB Proxy](https://rylan67stuff.science.home-webserver.de/#home)
 
-[Interstellar](http://khanhow-to-do-math.itafricagroup.com/67)
+[Interstellar](https://grandemass.goodfox.com.br/67)
 
 [Space Proxy](https://info.bostoncareercounselor.com/)
 
