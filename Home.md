@@ -23,7 +23,7 @@
 
 [Copilot](https://copilot.microsoft.com/)
 
-[Deepseek](https://chat.deepseek.com/sign_in)
+[Deepseek](https://play.juicemind.com/dashboard/my-projects)
 
 [Poe](https://poe.com/login)
 
